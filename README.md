@@ -1,0 +1,1 @@
+# Python-resize-images-script
